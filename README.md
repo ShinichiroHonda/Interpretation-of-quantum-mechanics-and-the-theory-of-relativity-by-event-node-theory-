@@ -1,0 +1,2 @@
+# Interpretation-of-quantum-mechanics-and-the-theory-of-relativity-by-event-node-theory-
+This paper proposes a discrete model where causality, time, and gravity emerge from a single primitive: the node (an irreversible CP map). Time is the cumulative count of nodes, while gravity arises from node density gradients. This framework resolves the quantum measurement problem and offers testable predictions for gravity-induced decoherence.
